@@ -25178,5 +25178,18 @@
     "start_date_local": "2026-12-05T16:44:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 33326.6,
+    "elevation_gain": 246.0,
+    "id": "21264681608",
+    "moving_time": 4077.0,
+    "name": "MyWhoosh - TT Speed #1",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T20:38:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
