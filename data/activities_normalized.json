@@ -25217,5 +25217,18 @@
     "start_date_local": "2026-12-09T18:35:39Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 36913.8,
+    "elevation_gain": 119.0,
+    "id": "21300585824",
+    "moving_time": 4253.0,
+    "name": "MyWhoosh - Aerobic 15's #1",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T20:02:01Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
