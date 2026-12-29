@@ -13670,6 +13670,13 @@
       "subtype": "VirtualRide",
       "type": "VirtualRide",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 9,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30027,11 +30034,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2729.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21505837454"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2709.0
         }
       }
     }
   },
-  "generated_at": "2026-12-29T00:07:15.839361+00:00",
+  "generated_at": "2026-12-29T21:46:16.560675+00:00",
   "other_bucket": "OtherSports",
   "repo": "FunnyElevator/git-sweaty",
   "source": "strava",
