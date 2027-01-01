@@ -13684,6 +13684,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 9,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -30061,9 +30068,22 @@
           "moving_time": 2709.0
         }
       }
+    },
+    "2027": {
+      "WeightTraining": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21542029491"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2683.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:15:37.905594+00:00",
+  "generated_at": "2027-01-01T21:38:24.355272+00:00",
   "other_bucket": "OtherSports",
   "repo": "FunnyElevator/git-sweaty",
   "source": "strava",
@@ -30175,6 +30195,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
